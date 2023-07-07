@@ -1,0 +1,16 @@
+# MaidIllagerFabric wiki
+![2023-06-02_22 08 54](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/assets/17330907/7a761c59-a6c2-4040-96ab-6f2f05f2b528)
+このページはMinecraft Fabric用のMod "MaidIllagerFabric" のwikiです。
+
+# MaidIllager とは
+邪悪な村人の見た目が若干変わるModです。  
+これはFabric版です。[Forge版はこちら](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/wiki)
+
+[LittleMaidModelLoader-Architectury](https://github.com/SistrScarlet/LittleMaidModelLoader-Architectury)のテクスチャ画像を改変の上使用しています。    
+あみたろの声素材工房様( https://amitaro.net/ )の音声を使用しています。
+
+# ダウンロード
+リンク先にある`.jar`ファイルをダウンロードして、`mods`フォルダに入れてください。
+|リンク|対応バージョン|
+|---|---|
+|[0.2.1-fabric-1.20.1](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases/tag/v0.2.1-fabric-1.20.1)|1.20.1|
