@@ -17,7 +17,7 @@
 リンク先にある`.jar`ファイルをダウンロードして、`mods`フォルダに入れてください。
 |リンク|対応バージョン|
 |---|---|
-|[0.3-fabric-1.20.1](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases/tag/v0.3-fabric-1.20.1)|1.20.1|
+|[0.3.1-fabric-1.20.1](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases/tag/v0.3.1-fabric-1.20.1)|1.20.1|
 
 [以前のバージョンはこちら](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases)
 
