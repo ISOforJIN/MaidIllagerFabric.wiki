@@ -9,6 +9,10 @@
 [LittleMaidModelLoader-Architectury](https://github.com/SistrScarlet/LittleMaidModelLoader-Architectury)のテクスチャ画像を改変の上使用しています。    
 あみたろの声素材工房様( https://amitaro.net/ )の音声を使用しています。
 
+# 対応バージョン
+- Minecraft Fabric 1.20.1
+- Minecraft Fabric 1.19
+
 # 注意
 - このMODは開発中です。導入は自己責任でお願いします。
 - 営利目的での利用は禁止です。
@@ -18,6 +22,7 @@
 |リンク|対応バージョン|
 |---|---|
 |[0.3.1-fabric-1.20.1](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases/tag/v0.3.1-fabric-1.20.1)|1.20.1|
+|[0.1-fabric-1.19](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases/tag/v0.1-fabric-1.19)|1.19|
 
 [以前のバージョンはこちら](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases)
 
