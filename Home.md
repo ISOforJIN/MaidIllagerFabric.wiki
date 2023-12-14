@@ -22,7 +22,7 @@
 リンク先にある`.jar`ファイルをダウンロードして、`mods`フォルダに入れてください。
 |リンク|対応バージョン|
 |---|---|
-|[0.2.1-fabric-1.20.2](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases/tag/v0.2.1-fabric-1.20.2)|1.20.2|
+|[0.3-fabric-1.20.2](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases/tag/v0.3-fabric-1.20.2)|1.20.2|
 |[0.4.1-fabric-1.20.1](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases/tag/v0.4.1-fabric-1.20.1)|1.20.1|
 |[0.2.1-fabric-1.19](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases/tag/v0.2.1-fabric-1.19)|1.19|
 
