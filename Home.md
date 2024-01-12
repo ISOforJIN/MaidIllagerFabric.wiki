@@ -32,7 +32,7 @@
 
 # テクスチャ切替機能
 2種類のテクスチャがあり、切り替えられます。  
-左: 変更前(`umuLike=false`) , 右: 変更後(`umuLike=true`)   
+左: 変更前, 右: 変更後   
 <div>
 <img src="https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/assets/17330907/755dc9fe-b8bc-44c7-b0b0-54f3d4ef210b" width="48%" alt="2023-12-14_22 19 29"/>
 <img src="https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/assets/17330907/984cab1a-4b45-4d6f-8cd3-9d0cce2af0d5" width="48%" alt="2023-12-14_22 23 13"/>
@@ -40,7 +40,7 @@
 
 切り替える方法は以下の2種類です。
 
-## 1. GUIで切り替える(前提MODあり)
+## 1. GUIで切り替える(1.20.x用のみ。前提MODあり)
 - [Mod Menu](https://modrinth.com/mod/modmenu)
 - [Cloth Config API](https://modrinth.com/mod/cloth-config)
 を入れることで、MOD一覧画面から切り替えることができます。  
