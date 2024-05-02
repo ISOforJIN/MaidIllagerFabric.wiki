@@ -19,7 +19,7 @@
 - Minecraft Fabric 1.19
 
 # 注意
-- このMODは開発中です。導入は自己責任でお願いします。
+- このModは開発中です。導入は自己責任でお願いします。
 - 営利目的での利用は禁止です。
 
 # ダウンロード
@@ -41,11 +41,11 @@
 
 切り替える方法は以下の2種類です。
 
-## 1. GUIで切り替える(1.20.x用のみ。前提MODあり)
+## 1. GUIで切り替える(1.20.x用のみ。前提Modあり)
 - [Mod Menu](https://modrinth.com/mod/modmenu)
 - [Cloth Config API](https://modrinth.com/mod/cloth-config)
-を入れることで、MOD一覧画面から切り替えることができます。  
+を入れることで、Mod一覧画面から切り替えることができます。  
 <img width="95%" alt="2024-01-12 18 39 25" src="https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/assets/17330907/5ecd19c2-5b32-46ba-9469-ea4b81d47eb9">
 
-## 2. propertiesファイルを直接書き換える(前提MODなし)  
+## 2. propertiesファイルを直接書き換える(前提Modなし)  
 `config`フォルダ(`mods`フォルダと同じ階層にあります)の`maidillagerconfig.properties`ファイルにある`umuLike`の値を`false`から`true`に書き換えます。  
