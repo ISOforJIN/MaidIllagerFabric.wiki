@@ -10,13 +10,8 @@
 あみたろの声素材工房様( https://amitaro.net/ )の音声を使用しています。
 
 # 対応バージョン
-- Minecraft Fabric 1.20.6
-- Minecraft Fabric 1.20.5
-- Minecraft Fabric 1.20.4
-- Minecraft Fabric 1.20.3
-- Minecraft Fabric 1.20.2
-- Minecraft Fabric 1.20.1
-- Minecraft Fabric 1.20
+- Minecraft Fabric 1.21-1.21.1
+- Minecraft Fabric 1.20-1.20.6
 - Minecraft Fabric 1.19
 
 # 注意
@@ -27,6 +22,7 @@
 リンク先にある`.jar`ファイルをダウンロードして、`mods`フォルダに入れてください。
 |リンク|対応バージョン|
 |---|---|
+|[0.1-fabric-1.21.x](https://github.com/ISOforJIN/MaidIllagerFabric/releases/tag/v0.1-fabric-1.21.x)|1.21, 1.21.1|
 |[0.2.2-fabric-1.20.x](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases/tag/v0.2.2-fabric-1.20.x)|1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6|
 |[0.3-fabric-1.19](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/releases/tag/v0.3-fabric-1.19)|1.19|
 
@@ -42,7 +38,7 @@
 
 切り替える方法は以下の2種類です。
 
-## 1. GUIで切り替える(1.20.x用のみ。前提Modあり)
+## 1. GUIで切り替える(1.20.x用および1.21.x用のみ。前提Modあり)
 - [Mod Menu](https://modrinth.com/mod/modmenu)
 - [Cloth Config API](https://modrinth.com/mod/cloth-config)
 を入れることで、Mod一覧画面から切り替えることができます。  
